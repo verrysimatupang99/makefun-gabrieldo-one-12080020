@@ -1,0 +1,5 @@
+Dependency-free TypeScript entry that writes a 996-character, paste-ready one-shot TypeScript prompt formula to `entry.txt`.
+
+[![make.fun · u-gabrieldo-one-shot-typescript-prompt-formula-7166b351](https://make.fun/badge/u-gabrieldo-one-shot-typescript-prompt-formula-7166b351.svg)](https://make.fun/bounty/u-gabrieldo-one-shot-typescript-prompt-formula-7166b351?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=u-gabrieldo-one-shot-typescript-prompt-formula-7166b351)
+[![rank](https://make.fun/badge/u-gabrieldo-one-shot-typescript-prompt-formula-7166b351/verrysimatupang99/makefun-gabrieldo-one-12080020/rank.svg)](https://make.fun/bounty/u-gabrieldo-one-shot-typescript-prompt-formula-7166b351/leaderboard?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=u-gabrieldo-one-shot-typescript-prompt-formula-7166b351)
+[![reward](https://make.fun/badge/u-gabrieldo-one-shot-typescript-prompt-formula-7166b351/verrysimatupang99/makefun-gabrieldo-one-12080020/reward.svg)](https://make.fun/bounty/u-gabrieldo-one-shot-typescript-prompt-formula-7166b351?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=u-gabrieldo-one-shot-typescript-prompt-formula-7166b351)
